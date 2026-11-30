@@ -79,7 +79,7 @@ Access to the proprietary source code, container images, and deployment runbooks
 
 - **Author & Copyright Holder**: Shardendu Mishra
 - **Email**: mishrashardendu22@gmail.com
-- **Website**: [mishrashardendu22.is-a.dev](https://mishrashardendu22.is-a.dev)
+- **Website**: [mishrashardendu22.dev](https://mishrashardendu22.dev)
 - **GitHub Profile**: [@MishraShardendu22](https://github.com/MishraShardendu22)
 
 ---
